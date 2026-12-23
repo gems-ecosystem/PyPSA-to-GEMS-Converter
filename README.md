@@ -180,3 +180,5 @@ Published versions are listed on the [releases page](https://github.com/gems-eco
 ## License
 
 PyPSA-to-GEMS-Converter is licensed under the [Mozilla Public License 2.0](LICENSE).
+
+PyPSA-to-GEMS-Converter was started by [RTE](https://www.rte-france.com). Thanks to all its contributors, listed in [AUTHORS.txt](AUTHORS.txt).
