@@ -2,6 +2,7 @@
     <b>PyPSA to GEMS Converter</b> 
 </div>
 
+[![Tests](https://github.com/AntaresSimulatorTeam/PyPSA-to-GEMS-Converter/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/AntaresSimulatorTeam/PyPSA-to-GEMS-Converter/actions/workflows/tests.yml)
 [![License](https://img.shields.io/github/license/AntaresSimulatorTeam/PyPSA-to-GEMS-Converter.svg)](LICENSE)
 ![Python Version from PEP 621 TOML](https://img.shields.io/python/required-version-toml?tomlFilePath=https%3A%2F%2Fraw.githubusercontent.com%2FAntaresSimulatorTeam%2FPyPSA-to-GEMS-Converter%2Fmain%2Fpyproject.toml)
 [![PyPSA](https://img.shields.io/badge/PyPSA-1.4.0-blue.svg)](https://pypsa.org/)
