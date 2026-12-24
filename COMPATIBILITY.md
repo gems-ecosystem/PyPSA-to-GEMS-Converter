@@ -302,6 +302,6 @@ Parameters not relevant for DC LOPF (silently ignored):
 | Component | Current Version | Version File |
 |-----------|----------------|--------------|
 | Converter | 0.0.3 | `pyproject.toml` |
-| PyPSA Models Library | 2.2.0 | `resources/pypsa_models/pypsa_models.yml` |
+| PyPSA Models Library | 2.2.1 | `resources/pypsa_models/pypsa_models.yml` |
 | PyPSA | 1.4.0 | `pyproject.toml` |
 | Antares-Simulator | 10.2.0 | `dependencies.json` |

@@ -10,6 +10,13 @@ Versioning follows the rules defined in `COMPATIBILITY.md`:
 
 ---
 
+## [2.2.1] — 2026-12-24
+
+### Changed
+- The file header names the GEMS Ecosystem project. No model changes.
+
+---
+
 ## [2.2.0] — 2026-12-07
 
 - **Added** `hours_per_time_step` to `generator`, `storage_unit` and `store` — number of hours represented by one
