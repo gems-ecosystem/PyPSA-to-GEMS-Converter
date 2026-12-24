@@ -8,7 +8,7 @@
 #
 # SPDX-License-Identifier: MPL-2.0
 #
-# This file is part of the Antares project.
+# This file is part of the GEMS Ecosystem project.
 
 # Library of models for the emulation of PyPSA
 # References for PyPSA
@@ -22,7 +22,7 @@
 
 library:
   id: pypsa_models
-  version: "2.2.0"
+  version: "2.2.1"
   description: PyPSA model library 
   #https://pypsa.readthedocs.io/en/latest/user-guide/components.html#
 
