@@ -166,6 +166,8 @@ Contributions are welcome. This repository follows the [contribution guide](http
 
 Questions, bug reports and feature requests go to the [issue tracker](https://github.com/gems-ecosystem/PyPSA-to-GEMS-Converter/issues) of this repository.
 
+General contact: <gems-ecosystem@rte-france.com>
+
 Mailing lists and chat channels: TO BE CONFIRMED BY THE MAINTAINERS.
 
 Project meetings: TO BE CONFIRMED BY THE MAINTAINERS.
