@@ -1,0 +1,36 @@
+# Copyright (c) 2026, RTE (https://www.rte-france.com)
+#
+# See AUTHORS.txt
+#
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+#
+# SPDX-License-Identifier: MPL-2.0
+#
+# This file is part of the GEMS Ecosystem project.
+
+version = 1
+
+# Files without a license header: formats without comments, documentation,
+# notebooks, and files that must stay byte-identical (the checksum and the
+# changelog of the model library, copied to GEMS as they are).
+# Not listed, on purpose: the network files in resources/test_files/. Ten of
+# them match PyPSA examples or PyPSA-Eur outputs, and the origin of the
+# other sixteen is to be confirmed.
+[[annotations]]
+path = [
+  ".gitignore",
+  ".github/*.md",
+  ".github/ISSUE_TEMPLATE/**",
+  "*.md",
+  "AUTHORS.txt",
+  "dependencies.json",
+  "pyproject.toml",
+  "uv.lock",
+  "resources/pypsa_models/CHANGELOG-pypsa_models_library.md",
+  "resources/pypsa_models/pypsa_models.yml.sha256",
+  "tests/local_benchmark/*.ipynb",
+]
+SPDX-FileCopyrightText = "Copyright (c) 2026, RTE (https://www.rte-france.com)"
+SPDX-License-Identifier = "MPL-2.0"

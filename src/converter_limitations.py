@@ -8,7 +8,7 @@
 #
 # SPDX-License-Identifier: MPL-2.0
 #
-# This file is part of the Antares project.
+# This file is part of the GEMS Ecosystem project.
 """Converter limitations: the PyPSA features the converter doesn't model (see COMPATIBILITY.md).
 
 check_converter_limitations() runs in the PyPSAStudyConverter constructor, before any file is written.

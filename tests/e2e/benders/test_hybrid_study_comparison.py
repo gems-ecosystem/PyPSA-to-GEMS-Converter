@@ -8,7 +8,7 @@
 #
 # SPDX-License-Identifier: MPL-2.0
 #
-# This file is part of the Antares project.
+# This file is part of the GEMS Ecosystem project.
 
 """
 Cross-checks PyPSA / GemsPy / Antares Modeler / Antares Solver on the same converted

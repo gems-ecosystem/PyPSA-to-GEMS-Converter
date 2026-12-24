@@ -8,7 +8,7 @@
 #
 # SPDX-License-Identifier: MPL-2.0
 #
-# This file is part of the Antares project.
+# This file is part of the GEMS Ecosystem project.
 """The converter rejects PyPSA features it doesn't model, and accepts networks left at PyPSA's defaults."""
 
 import logging

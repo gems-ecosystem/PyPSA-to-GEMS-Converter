@@ -8,7 +8,7 @@
 #
 # SPDX-License-Identifier: MPL-2.0
 #
-# This file is part of the Antares project.
+# This file is part of the GEMS Ecosystem project.
 
 """Shared helpers for the PyPSA vs Antares-modeler end-to-end tests (test_end_2_end_*.py)."""
 

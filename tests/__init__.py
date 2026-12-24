@@ -8,6 +8,6 @@
 #
 # SPDX-License-Identifier: MPL-2.0
 #
-# This file is part of the Antares project.
+# This file is part of the GEMS Ecosystem project.
 
 from .utils import extend_quota, load_pypsa_study, scale_load

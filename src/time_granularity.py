@@ -8,7 +8,7 @@
 #
 # SPDX-License-Identifier: MPL-2.0
 #
-# This file is part of the Antares project.
+# This file is part of the GEMS Ecosystem project.
 """Mapping of PyPSA snapshot weightings onto the GEMS time-granularity parameters.
 
 PyPSA stores the time resolution in ``network.snapshot_weightings``, a DataFrame with three columns

@@ -8,7 +8,7 @@
 #
 # SPDX-License-Identifier: MPL-2.0
 #
-# This file is part of the Antares project.
+# This file is part of the GEMS Ecosystem project.
 
 from .gems_system_yml_schema import GemsComponent, GemsComponentParameter, GemsPortConnection, GemsSystem
 from .modeler_parameter_yml_schema import AntaresModelerParameters
