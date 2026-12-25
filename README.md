@@ -178,7 +178,7 @@ Do not report a security vulnerability in a public issue. Follow the [security p
 
 ## Releases
 
-Published versions are listed on the [releases page](https://github.com/gems-ecosystem/PyPSA-to-GEMS-Converter/releases) and on [PyPI](https://pypi.org/project/pypsa-to-gems-converter/). The [compatibility matrix](COMPATIBILITY.md) gives the PyPSA and Antares Simulator versions supported by each release.
+Published versions are listed on the [releases page](https://github.com/AntaresSimulatorTeam/PyPSA-to-GEMS-Converter/releases) and on [PyPI](https://pypi.org/project/pypsa-to-gems-converter/). The [compatibility matrix](COMPATIBILITY.md) gives the PyPSA and Antares Simulator versions supported by each release.
 
 ## License
 
