@@ -2,6 +2,7 @@
     <b>PyPSA to GEMS Converter</b> 
 </div>
 
+[![Tests](https://github.com/AntaresSimulatorTeam/PyPSA-to-GEMS-Converter/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/AntaresSimulatorTeam/PyPSA-to-GEMS-Converter/actions/workflows/tests.yml)
 [![License](https://img.shields.io/github/license/AntaresSimulatorTeam/PyPSA-to-GEMS-Converter.svg)](LICENSE)
 ![Python Version from PEP 621 TOML](https://img.shields.io/python/required-version-toml?tomlFilePath=https%3A%2F%2Fraw.githubusercontent.com%2FAntaresSimulatorTeam%2FPyPSA-to-GEMS-Converter%2Fmain%2Fpyproject.toml)
 [![PyPSA](https://img.shields.io/badge/PyPSA-1.4.0-blue.svg)](https://pypsa.org/)
@@ -18,7 +19,7 @@ This converter is based on the representation of the PyPSA models of components 
 - [How the Converter Works](#how-the-converter-works)
 - [Input and Output of the Converter](#input-and-output-of-the-converter)
 - [Current Limitations of the Converter](COMPATIBILITY.md#converter-limitations)
-- [Step-by-Step Guide: Manually Executing a Simulation in GEMS Modeler](#step-by-step-guide-manually-executing-a-simulation-in-gems-modeler)
+- [Step-by-Step Guide: Manually Executing a Simulation in GEMS Modeler](#2-step-by-step-guide-manually-executing-a-simulation-in-gems-modeler)
 - [Comparing Results Between GEMS Modeler and PyPSA](#comparing-results-between-gems-modeler-and-pypsa)
 
 
@@ -156,3 +157,31 @@ subprocess.run([
 If you want to see detailed statistics and a comparison between **Antares Modeler** and **PyPSA study optimization**, you can check the full analysis here:  
 
 👉 [View benchmark analysis](tests/local_benchmark/benchmark_analysis.ipynb)
+
+## Contributing
+
+Contributions are welcome. This repository follows the [contribution guide](https://github.com/gems-ecosystem/GEMS/blob/main/CONTRIBUTING.md), the [code of conduct](https://github.com/gems-ecosystem/GEMS/blob/main/CODE_OF_CONDUCT.md), the [security policy](https://github.com/gems-ecosystem/GEMS/blob/main/SECURITY.md) and the [governance](https://github.com/gems-ecosystem/GEMS/blob/main/GOVERNANCE.md) of the GEMS project, kept in the GEMS repository.
+
+## Support
+
+Questions, bug reports and feature requests go to the [issue tracker](https://github.com/gems-ecosystem/PyPSA-to-GEMS-Converter/issues) of this repository.
+
+General contact: <gems-ecosystem@rte-france.com>
+
+Mailing lists and chat channels: TO BE CONFIRMED BY THE MAINTAINERS.
+
+Project meetings: TO BE CONFIRMED BY THE MAINTAINERS.
+
+## Security
+
+Do not report a security vulnerability in a public issue. Follow the [security policy](https://github.com/gems-ecosystem/GEMS/blob/main/SECURITY.md) of the GEMS project.
+
+## Releases
+
+Published versions are listed on the [releases page](https://github.com/AntaresSimulatorTeam/PyPSA-to-GEMS-Converter/releases) and on [PyPI](https://pypi.org/project/pypsa-to-gems-converter/). The [compatibility matrix](COMPATIBILITY.md) gives the PyPSA and Antares Simulator versions supported by each release.
+
+## License
+
+PyPSA-to-GEMS-Converter is licensed under the [Mozilla Public License 2.0](LICENSE).
+
+PyPSA-to-GEMS-Converter was started by [RTE](https://www.rte-france.com). Thanks to all its contributors, listed in [AUTHORS.txt](AUTHORS.txt).
